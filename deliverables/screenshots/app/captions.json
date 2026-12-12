@@ -1,0 +1,94 @@
+[
+ [
+  "01-login",
+  "Sign-in screen (start)"
+ ],
+ [
+  "02-code",
+  "Code sent: dev mode shows the 5-digit code"
+ ],
+ [
+  "03-signup",
+  "New number: sign-up step"
+ ],
+ [
+  "04-signed-in",
+  "Signed in: chats panel, message area, API console"
+ ],
+ [
+  "05-group",
+  "Ann creates the group \"Project team\""
+ ],
+ [
+  "06-channel",
+  "Ann creates the channel \"Announcements\""
+ ],
+ [
+  "07-chat-ann",
+  "Private chat, Ann's view, with live WebSocket updates"
+ ],
+ [
+  "08-chat-bob",
+  "Private chat, Bob's view"
+ ],
+ [
+  "09-api-my-sessions",
+  "API console: My sessions"
+ ],
+ [
+  "10-api-update-profile",
+  "API console: Update profile"
+ ],
+ [
+  "11-api-set-username",
+  "API console: Set username"
+ ],
+ [
+  "12-api-privacy-last-seen-contacts-only",
+  "API console: Privacy: last seen contacts only"
+ ],
+ [
+  "13-api-upload-media-base64",
+  "API console: Upload media (base64)"
+ ],
+ [
+  "14-api-create-poll",
+  "API console: Create poll"
+ ],
+ [
+  "15-api-save-folder",
+  "API console: Save folder"
+ ],
+ [
+  "16-api-chat-folders",
+  "API console: Chat folders"
+ ],
+ [
+  "17-api-buy-premium-dev-receipt",
+  "API console: Buy Premium (dev receipt)"
+ ],
+ [
+  "18-api-business-greeting-premium",
+  "API console: Business greeting (Premium)"
+ ],
+ [
+  "19-api-buy-100-stars-dev-receipt",
+  "API console: Buy 100 Stars (dev receipt)"
+ ],
+ [
+  "20-api-stars-balance",
+  "API console: Stars balance"
+ ],
+ [
+  "21-api-stories-feed",
+  "API console: Stories feed"
+ ],
+ [
+  "22-api-create-bot",
+  "API console: Create bot"
+ ],
+ [
+  "23-api-health",
+  "API console: Health"
+ ]
+]
